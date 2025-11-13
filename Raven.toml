@@ -1,0 +1,6 @@
+[targets]
+"Discord.exe" = ["Efficiency"]
+"Spotify.exe" = ["Efficiency"]
+"Raven.exe" = ["Efficiency"]
+"notepad.exe" = ["Efficiency"]
+"WhatsApp.exe" = ["Efficiency"]
